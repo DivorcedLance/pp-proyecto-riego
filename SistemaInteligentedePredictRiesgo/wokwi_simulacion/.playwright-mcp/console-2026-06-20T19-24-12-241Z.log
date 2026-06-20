@@ -1,0 +1,443 @@
+[     353ms] [ERROR] Failed to load resource: the server responded with a status of 503 (Service Unavailable) @ https://cold-parents-share.loca.lt/analisis-vivo:0
+[  117715ms] [ERROR] Failed to load resource: the server responded with a status of 511 (Network Authentication Required) @ https://seven-steaks-admire.loca.lt/analisis-vivo:0
+[  118496ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-3348141524258509&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1781983570&plat=3%3A2097152%2C4%3A2097152%2C9%3A32776%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fseven-steaks-admire.loca.lt%2Fanalisis-vivo&pra=5&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJXaW5kb3dzIiwiMTkuMC4wIiwieDg2IiwiIiwiMTQ5LjAuNzgyNy4xMTUiLG51bGwsMCxudWxsLCI2NCIsW1siR29vZ2xlIENocm9tZSIsIjE0OS4wLjc4MjcuMTE1Il0sWyJDaHJvbWl1bSIsIjE0OS4wLjc4MjcuMTE1Il0sWyJOb3QpQTtCcmFuZCIsIjI0LjAuMC4wIl1dLDBd&dt=1781983570622&bpp=1&bdt=667&idt=24&shv=r20260617&mjsv=m202606150101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=5509255679454&frm=20&pv=2&u_tz=-300&u_his=9&u_h=1440&u_w=2560&u_ah=1392&u_aw=2560&u_cd=32&u_sd=1&dmc=16&adx=-12245933&ady=-12245933&biw=1263&bih=552&scr_x=0&scr_y=0&eid=31099198&oid=2&pvsid=2837827824377463&tmod=1549172867&uas=0&nvt=1&fsapi=1&fc=1920&brdim=1273%2C0%2C1273%2C0%2C2560%2C0%2C1294%2C703%2C1278%2C552&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1.01&ifi=1&uci=a!1&fsb=1&dtd=32:0
+[  118617ms] [ERROR] Failed to load resource: the server responded with a status of 511 (Network Authentication Required) @ https://seven-steaks-admire.loca.lt/favicon.ico:0
+[  121811ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://seven-steaks-admire.loca.lt/favicon.ico:0
+[  122448ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  122551ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  125735ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  125849ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  128443ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  128540ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  131730ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  131824ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  134389ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  134496ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  137662ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  137761ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  141263ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  141348ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  143793ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  143847ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  146653ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  146747ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  149699ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  149808ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  152722ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  152827ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  155636ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  155741ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  158564ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  158672ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  161675ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  161786ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  164646ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  164752ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  167624ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  167736ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  170894ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  171002ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  173642ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  173743ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  176635ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  176729ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  179601ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  179706ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  182599ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  182705ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  185761ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  185858ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  188705ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  188816ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  191612ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  191714ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  194787ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  194856ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  197606ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  197708ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  200725ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  200844ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  203703ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  203812ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  206848ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  207079ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  209699ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  209796ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  212638ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  212754ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  215675ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  215787ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  218753ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  218857ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  221635ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  221751ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  224605ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  224704ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  227611ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  227823ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  230602ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  230693ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  233715ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  233812ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  236600ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  236692ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  239696ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  239808ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  242753ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  242858ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  245984ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  246029ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  248632ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  248734ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  251627ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  251730ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  254725ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  254835ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  257646ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  257741ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  260715ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  260812ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  263657ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  263755ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  266809ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  266907ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  269708ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  269801ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  272647ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  272745ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  275625ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  275728ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  278701ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  278803ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  281793ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  281894ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  284635ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  284747ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  287852ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  287965ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  290929ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  291038ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  293663ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  293763ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  296830ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  296934ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  299904ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  300021ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  302607ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  302701ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  305624ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  305737ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  308855ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  308952ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  311405ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  311508ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  314420ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  314519ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  317710ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  317812ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  320606ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  320705ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  323636ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  323736ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  326695ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  326794ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  329630ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  329699ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  332689ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  332790ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  335687ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  335793ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  338736ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  338845ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  341636ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  341740ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  344719ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  344814ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  347638ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  347747ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  350645ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  350743ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  353733ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  353832ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  356636ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  356744ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  359649ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  359753ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  362667ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  362791ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  365704ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  365810ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  368735ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  368839ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  371662ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  371763ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  374754ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  374855ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  377521ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  377627ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  380628ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  380732ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  383604ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  383712ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  386583ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  386694ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  389702ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  389805ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  392721ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  392822ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  395659ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  395770ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  398639ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  398744ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  401622ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  401728ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  404708ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  404807ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  407677ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  407782ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  410596ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  410702ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  413617ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  413729ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  416861ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  416974ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  419649ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  419760ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  422679ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  422775ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  425603ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  425712ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  428705ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  428813ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  431706ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  431805ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  434787ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  434963ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  437678ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  437779ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  440647ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  440749ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  443787ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  443898ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  446620ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  446734ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  449494ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  449621ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  452854ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  452961ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  455636ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  455730ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  458653ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  458749ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  461644ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  461745ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  464717ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  464825ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  467642ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  467727ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  470723ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  470825ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  473710ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  473811ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  476673ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  476756ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  479621ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  479741ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  482656ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  482760ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  485703ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  485808ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  489302ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  489411ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  491773ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  491875ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  494708ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  494929ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  497688ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  497797ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  500602ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  500701ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  503678ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  503779ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  506753ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  506854ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  509901ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  510010ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  512625ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  512734ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  515671ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  515782ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  518711ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  518823ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  521639ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  521744ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  524717ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  524832ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  527842ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  527941ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  530711ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  530817ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  533628ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  533733ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  536576ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  536681ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  539621ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  539724ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  542629ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  542729ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  545657ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  545766ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  548755ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  548854ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  551585ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  551696ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  554716ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  554819ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  557591ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  557690ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  560640ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  560751ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  563730ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  563840ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  566730ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  566835ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  569450ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  569560ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  572620ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  572725ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  575668ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  575777ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  578692ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  578807ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  581872ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  581986ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  584718ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  584819ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  587537ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  587642ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  590757ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  590847ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  593804ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  593902ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  596706ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  596814ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  599634ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  599731ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  602871ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  602971ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  605834ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  605941ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  608645ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  608754ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  611445ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  611539ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  614840ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  614841ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  617693ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  617796ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  620576ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  620684ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  623896ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  624005ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  626629ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  626728ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  629680ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  629908ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  632925ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  633090ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  635709ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  635808ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  638605ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  638699ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  641411ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  641515ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  644702ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  644809ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  647701ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  647830ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  650618ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  650720ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  653646ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  653757ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  656663ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  656768ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  659918ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  660025ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  662633ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  662750ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  665686ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  665799ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  668807ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  668897ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  671873ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  671979ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  674860ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  674960ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  677803ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  677870ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  680639ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  680736ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  683697ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  683807ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  686673ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  686790ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  689577ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  689685ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  692589ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  692696ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  695623ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  695726ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  698713ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  698818ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  701618ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  701724ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  704710ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  704847ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  707721ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  707824ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  710632ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  710748ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  713756ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  713834ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  716638ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  716742ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  719613ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  719715ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  722714ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  722821ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  725493ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  725610ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  728642ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  728759ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  731703ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  731788ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  734746ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  734859ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  737731ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  737840ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  740702ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  740812ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  743609ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  743714ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  746710ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  746821ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  749641ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  749766ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  752447ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  752561ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  755727ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  755878ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  758775ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  758877ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  761451ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  761553ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  764712ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  764809ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  767616ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  767723ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  770745ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  770847ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  773741ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  773849ms] Unexpected token '<', "<!doctype "... is not valid JSON
+[  776635ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://seven-steaks-admire.loca.lt/api/latest-firebase:0
+[  776743ms] Unexpected token '<', "<!doctype "... is not valid JSON

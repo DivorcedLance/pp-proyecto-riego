@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+out/
+*.elf
+*.bin
+*.hex
+
+# Arduino CLI staging cache (used by build.ps1)
+%TEMP%/wokwi-build-staging/
+%TEMP%/wokwi-build-out/
+
+# Editor / OS
+.vscode/*
+!.vscode/settings.json
+.DS_Store
+Thumbs.db

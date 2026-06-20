@@ -1,0 +1,747 @@
+{% extends "base.html" %}
+
+{% block content %}
+<style>
+/* ====== Theme overrides ====== */
+body { background: #0f1419; }
+.container.py-4 h2 { color: #e6f1ff; }
+.card { background: #1a1f2e; border: 1px solid #2a3142; color: #e6f1ff; }
+.card-header { background: #1f2937 !important; color: #e6f1ff !important; border-bottom: 1px solid #2a3142; }
+.card-header.bg-info, .card-header.bg-danger, .card-header.bg-success, .card-header.bg-warning, .card-header.bg-primary, .card-header.bg-dark { background: #1f2937 !important; color: #e6f1ff !important; }
+.text-muted { color: #8b95a7 !important; }
+.form-select, .form-control { background: #11151c; color: #e6f1ff; border-color: #2a3142; }
+.form-select option { background: #1a1f2e; }
+.alert-success { background: rgba(25,135,84,0.15); color: #75e6a3; border-color: rgba(25,135,84,0.4); }
+.alert-danger  { background: rgba(220,53,69,0.15); color: #ff8a96; border-color: rgba(220,53,69,0.4); }
+
+/* ====== Status dot (live indicator) ====== */
+.live-dot {
+    display: inline-block;
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: #6c757d;
+    margin-right: 6px;
+    box-shadow: 0 0 0 0 rgba(40, 200, 100, 0.6);
+    animation: pulse-grey 2s infinite;
+    vertical-align: middle;
+}
+.live-dot.online {
+    background: #28c864;
+    box-shadow: 0 0 0 0 rgba(40, 200, 100, 0.6);
+    animation: pulse-green 2s infinite;
+}
+.live-dot.offline {
+    background: #e84545;
+    box-shadow: 0 0 0 0 rgba(232, 69, 69, 0.6);
+    animation: pulse-red 2s infinite;
+}
+@keyframes pulse-green {
+    0%   { box-shadow: 0 0 0 0 rgba(40, 200, 100, 0.6); }
+    70%  { box-shadow: 0 0 0 8px rgba(40, 200, 100, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(40, 200, 100, 0); }
+}
+@keyframes pulse-red {
+    0%   { box-shadow: 0 0 0 0 rgba(232, 69, 69, 0.6); }
+    70%  { box-shadow: 0 0 0 8px rgba(232, 69, 69, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(232, 69, 69, 0); }
+}
+@keyframes pulse-grey {
+    0%   { box-shadow: 0 0 0 0 rgba(108, 117, 125, 0.6); }
+    70%  { box-shadow: 0 0 0 8px rgba(108, 117, 125, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(108, 117, 125, 0); }
+}
+
+/* ====== Edge vote tiles ====== */
+.vote-tile {
+    background: #11151c;
+    border: 2px solid #2a3142 !important;
+    color: #e6f1ff;
+    border-radius: 8px;
+    padding: 10px 4px;
+    transition: all 0.2s;
+}
+.vote-tile.vote-on  { background: rgba(40,200,100,0.15);  border-color: #28c864 !important; box-shadow: 0 0 8px rgba(40,200,100,0.3); }
+.vote-tile.vote-off { background: rgba(232,69,69,0.15);  border-color: #e84545 !important; }
+.vote-tile.vote-na  { background: #11151c; border-color: #2a3142 !important; }
+
+/* ====== Final decision banner ====== */
+.final-banner {
+    background: linear-gradient(135deg, #1a1f2e 0%, #2a3142 100%);
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid #2a3142;
+    text-align: center;
+}
+.final-banner.on  { border-color: #28c864; box-shadow: 0 0 16px rgba(40,200,100,0.2); }
+.final-banner.off { border-color: #6c757d; }
+
+/* ====== ESP32 + LCD device view ====== */
+.device-stage {
+    background: linear-gradient(135deg, #0a0e15 0%, #1a1f2e 100%);
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid #2a3142;
+}
+.esp32-board {
+    background: linear-gradient(180deg, #1a2a1a 0%, #0d1a0d 100%);
+    border: 2px solid #2a4a2a;
+    border-radius: 8px;
+    padding: 20px 28px;
+    width: 100%;
+    max-width: 600px;
+    position: relative;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.05);
+}
+.esp32-chip {
+    background: #0a0a0a;
+    border: 1px solid #333;
+    border-radius: 4px;
+    padding: 6px 16px;
+    display: inline-block;
+    color: #888;
+    font-family: 'Courier New', monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+.esp32-pin {
+    position: absolute;
+    width: 6px;
+    height: 12px;
+    background: #c9a45c;
+    border-radius: 1px;
+    box-shadow: 0 0 2px rgba(255,200,80,0.4);
+}
+.esp32-pin.left  { left: -3px; }
+.esp32-pin.right { right: -3px; }
+
+/* ====== LCD 20x4 display ====== */
+.lcd-frame {
+    background: linear-gradient(180deg, #2a3a2a 0%, #1a2a1a 100%);
+    border: 3px solid #1a1a1a;
+    border-radius: 6px;
+    padding: 16px 20px;
+    box-shadow: 0 0 0 1px #555, 0 4px 12px rgba(0,0,0,0.5), inset 0 0 8px rgba(0,200,100,0.15);
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+    position: relative;
+}
+.lcd-screen {
+    background: #0a2818;
+    border-radius: 3px;
+    padding: 10px 12px;
+    font-family: 'Courier New', 'Consolas', monospace;
+    font-size: 18px;
+    line-height: 1.25;
+    color: #33ff66;
+    text-shadow: 0 0 4px rgba(51, 255, 102, 0.6);
+    box-shadow: inset 0 0 12px rgba(0,0,0,0.5);
+    min-height: 110px;
+    position: relative;
+    overflow: hidden;
+}
+.lcd-screen::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: repeating-linear-gradient(
+        0deg,
+        rgba(0,0,0,0) 0,
+        rgba(0,0,0,0) 2px,
+        rgba(0,0,0,0.1) 3px,
+        rgba(0,0,0,0) 4px
+    );
+    pointer-events: none;
+}
+.lcd-row {
+    white-space: pre;
+    letter-spacing: 1px;
+    min-height: 1.25em;
+}
+.lcd-row.cursor::after {
+    content: "_";
+    animation: blink 1s infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }
+
+/* ====== Sensors icons strip ====== */
+.sensor-strip {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    width: 100%;
+    max-width: 600px;
+    padding: 8px;
+    background: rgba(0,0,0,0.2);
+    border-radius: 6px;
+    border: 1px solid #2a3142;
+}
+.sensor-pill {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    background: #11151c;
+    border: 1px solid #2a3142;
+    border-radius: 20px;
+    font-size: 12px;
+    color: #c9d1d9;
+}
+.sensor-pill .dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: #6c757d;
+}
+.sensor-pill .dot.on  { background: #28c864; box-shadow: 0 0 6px #28c864; }
+.sensor-pill .dot.off { background: #e84545; }
+
+/* ====== Hero header ====== */
+.page-hero {
+    background: linear-gradient(135deg, #0a0e15 0%, #1a3a1a 50%, #0a0e15 100%);
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin-bottom: 24px;
+    border: 1px solid #2a3142;
+    position: relative;
+    overflow: hidden;
+}
+.page-hero h2 {
+    color: #e6f1ff;
+    margin: 0;
+    font-weight: 300;
+    letter-spacing: -0.5px;
+}
+.page-hero .badge {
+    background: rgba(40,200,100,0.2);
+    color: #28c864;
+    border: 1px solid #28c864;
+    font-weight: 500;
+}
+.page-hero::after {
+    content: "";
+    position: absolute;
+    top: -50%; right: -10%;
+    width: 200px; height: 200px;
+    background: radial-gradient(circle, rgba(40,200,100,0.1) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+/* ====== Status pill (top-right of hero) ====== */
+.node-status {
+    display: flex; align-items: center; gap: 8px;
+    background: rgba(0,0,0,0.3);
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid #2a3142;
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    color: #c9d1d9;
+}
+.node-status .label { color: #6c757d; }
+.node-status .value { color: #e6f1ff; font-weight: 600; }
+</style>
+
+<div class="container py-4">
+    <!-- Hero header con status en vivo -->
+    <div class="page-hero d-flex justify-content-between align-items-center flex-wrap gap-3">
+        <div>
+            <h2><i class="bi bi-broadcast-pin text-success"></i> Análisis en Vivo</h2>
+            <small class="text-muted">Edge AI primario · RF + GB + Mamdani · &lt;5 ms · backend solo registra</small>
+        </div>
+        <div class="node-status">
+            <span class="live-dot" id="heroDot"></span>
+            <span class="label">node</span>
+            <span class="value" id="heroNode">--</span>
+            <span class="label">·</span>
+            <span class="label">última</span>
+            <span class="value" id="heroAge">--</span>
+        </div>
+    </div>
+
+    <div class="row">
+        <!-- Columna izquierda: device view + lectura + edge -->
+        <div class="col-lg-7 mb-3">
+            <!-- Device view (ESP32 + LCD virtual) -->
+            <div class="card shadow-sm mb-3">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0"><i class="bi bi-cpu"></i> Dispositivo (Wokwi sim.)</h5>
+                    <span class="badge bg-secondary" id="connStatus">
+                        <i class="bi bi-circle-fill"></i> --
+                    </span>
+                </div>
+                <div class="card-body">
+                    <div class="device-stage">
+                        <div class="esp32-board">
+                            <div class="esp32-pin left"  style="top: 20%;"></div>
+                            <div class="esp32-pin left"  style="top: 40%;"></div>
+                            <div class="esp32-pin left"  style="top: 60%;"></div>
+                            <div class="esp32-pin left"  style="top: 80%;"></div>
+                            <div class="esp32-pin right" style="top: 20%;"></div>
+                            <div class="esp32-pin right" style="top: 40%;"></div>
+                            <div class="esp32-pin right" style="top: 60%;"></div>
+                            <div class="esp32-pin right" style="top: 80%;"></div>
+                            <div style="text-align:center; margin-bottom: 12px;">
+                                <span class="esp32-chip">ESP32-WROOM-32</span>
+                            </div>
+                            <!-- LCD 20x4 -->
+                            <div class="lcd-frame">
+                                <div style="font-size:9px; color:#888; margin-bottom:4px; text-align:center;">LCD 20x4 · HD44780</div>
+                                <div class="lcd-screen" id="lcdScreen">
+                                    <div class="lcd-row" id="lcdRow0">MOI:--% T:--C H:--% .</div>
+                                    <div class="lcd-row" id="lcdRow1">RELE: --</div>
+                                    <div class="lcd-row" id="lcdRow2">DECISION --</div>
+                                    <div class="lcd-row" id="lcdRow3">VOTOS -/3 regar</div>
+                                </div>
+                            </div>
+                            <div style="text-align:center; margin-top:12px; color:#666; font-size:10px; font-family:'Courier New',monospace;">
+                                GPIO 16 17 18 19 21 22 · DHT22@4 · POT@34 · RELAY@26
+                            </div>
+                        </div>
+
+                        <!-- Sensor strip -->
+                        <div class="sensor-strip">
+                            <div class="sensor-pill">
+                                <span class="dot on" id="dotDHT"></span>
+                                <span>🌡 DHT22</span>
+                                <span class="text-muted" id="dhtVal">--</span>
+                            </div>
+                            <div class="sensor-pill">
+                                <span class="dot on" id="dotPOT"></span>
+                                <span>🎚 POT</span>
+                                <span class="text-muted" id="potVal">--</span>
+                            </div>
+                            <div class="sensor-pill">
+                                <span class="dot" id="dotRELAY"></span>
+                                <span>💧 RELE</span>
+                                <span class="text-muted" id="releVal">OFF</span>
+                            </div>
+                            <div class="sensor-pill">
+                                <span class="dot on" id="dotBUZZ"></span>
+                                <span>🔊 BUZZ</span>
+                                <span class="text-muted" id="buzzVal">idle</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lectura actual -->
+            <div class="card shadow-sm mb-3">
+                <div class="card-header bg-info">
+                    <h5 class="mb-0"><i class="bi bi-thermometer-half"></i> Lectura Actual</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row text-center">
+                        <div class="col-4">
+                            <small class="text-muted">Temperatura</small>
+                            <h2 class="text-danger mb-0" id="currentTemp">--</h2>
+                            <small class="text-muted">°C</small>
+                        </div>
+                        <div class="col-4">
+                            <small class="text-muted">Humedad</small>
+                            <h2 class="text-primary mb-0" id="currentHum">--</h2>
+                            <small class="text-muted">%</small>
+                        </div>
+                        <div class="col-4">
+                            <small class="text-muted">MOI</small>
+                            <h2 class="text-success mb-0" id="currentMoi">--</h2>
+                            <small class="text-muted" id="currentMoiCat">--</small>
+                        </div>
+                    </div>
+                    <div class="text-center mt-3">
+                        <small class="text-muted" id="currentTime">--</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Edge AI breakdown -->
+            <div class="card shadow-sm">
+                <div class="card-header bg-dark d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0"><i class="bi bi-cpu-fill"></i> Edge AI · Desglose de Voto</h5>
+                    <span id="edgeSrcBadge" class="badge bg-secondary">--</span>
+                </div>
+                <div class="card-body">
+                    <div class="row g-2 mb-3">
+                        <div class="col-4">
+                            <div class="vote-tile text-center" id="voteRFTile">
+                                <small class="text-muted">Random Forest</small>
+                                <div class="h4 mb-0" id="voteRF">-</div>
+                                <small class="text-muted">voto</small>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="vote-tile text-center" id="voteGBTile">
+                                <small class="text-muted">Gradient Boost</small>
+                                <div class="h4 mb-0" id="voteGB">-</div>
+                                <small class="text-muted">voto</small>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="vote-tile text-center" id="voteMamTile">
+                                <small class="text-muted">Mamdani</small>
+                                <div class="h4 mb-0" id="voteMam">-</div>
+                                <small class="text-muted">score</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="final-banner" id="finalBanner">
+                        <div class="h2 mb-1" id="finalSignal">--</div>
+                        <small class="text-muted" id="finalConf">confianza --</small>
+                    </div>
+                    <!-- Opinion del backend (informativa, NO se aplica al rele) -->
+                    <div class="mt-2 text-center" id="cloudOpinionBox">
+                        <small class="text-muted">Backend no respondio aun</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Columna derecha: parametros + historial -->
+        <div class="col-lg-5 mb-3">
+            <!-- Parametros de prediccion -->
+            <div class="card shadow-sm mb-3">
+                <div class="card-header bg-warning text-dark d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0"><i class="bi bi-gear-fill"></i> Parámetros</h5>
+                    <span id="paramsStatus" class="badge bg-success">
+                        <i class="bi bi-check-circle-fill"></i> Activo
+                    </span>
+                </div>
+                <div class="card-body">
+                    <form id="liveForm">
+                        <div class="mb-2">
+                            <label class="form-label small fw-bold mb-1">
+                                <i class="bi bi-flower1"></i> Cultivo
+                            </label>
+                            <select class="form-select form-select-sm" name="crop_id" id="liveCrop" onchange="onParamsChange()">
+                                <option value="Wheat" selected>Wheat</option>
+                                <option value="Chilli">Chilli</option>
+                                <option value="Potato">Potato</option>
+                                <option value="Carrot">Carrot</option>
+                                <option value="Tomato">Tomato</option>
+                            </select>
+                        </div>
+                        <div class="mb-2">
+                            <label class="form-label small fw-bold mb-1">
+                                <i class="bi bi-layers-fill"></i> Suelo
+                            </label>
+                            <select class="form-select form-select-sm" name="soil_type" id="liveSoil" onchange="onParamsChange()">
+                                <option value="Black Soil" selected>Black Soil</option>
+                                <option value="Clay Soil">Clay Soil</option>
+                                <option value="Sandy Soil">Sandy Soil</option>
+                                <option value="Red Soil">Red Soil</option>
+                                <option value="Loam Soil">Loam Soil</option>
+                                <option value="Alluvial Soil">Alluvial Soil</option>
+                                <option value="Chalky Soil">Chalky Soil</option>
+                            </select>
+                        </div>
+                        <div class="mb-2">
+                            <label class="form-label small fw-bold mb-1">
+                                <i class="bi bi-graph-up-arrow"></i> Etapa
+                            </label>
+                            <select class="form-select form-select-sm" name="seedling_stage" id="liveStage" onchange="onParamsChange()">
+                                <option value="Germination">Germination</option>
+                                <option value="Seedling Stage">Seedling Stage</option>
+                                <option value="Vegetative Growth / Root or Tuber Development">Vegetative</option>
+                                <option value="Flowering" selected>Flowering</option>
+                                <option value="Pollination">Pollination</option>
+                                <option value="Fruit/Grain/Bulb Formation">Fruit Formation</option>
+                                <option value="Maturation">Maturation</option>
+                                <option value="Harvest">Harvest</option>
+                            </select>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Historial reciente -->
+            <div class="card shadow-sm">
+                <div class="card-header bg-success d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0"><i class="bi bi-clock-history"></i> Historial Reciente</h5>
+                    <span class="badge bg-light text-dark" id="predictionCounter">
+                        0 entradas
+                    </span>
+                </div>
+                <div class="card-body">
+                    <div id="predictionsContainer"></div>
+                    <div id="noPredictions" class="text-center text-muted py-5">
+                        <i class="bi bi-inbox display-1"></i>
+                        <p class="mt-3">Esperando primera lectura del ESP32...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+let predictions = [];
+let currentParams = { crop: 'Wheat', soil: 'Black Soil', stage: 'Flowering' };
+let edgeInfo = null;
+let lastEdge = null;
+let lastRele = 0;
+
+function pad(s, n) { s = String(s); return s.length >= n ? s : s + ' '.repeat(n - s.length); }
+
+function fmtAge(seconds) {
+    if (seconds == null) return '--';
+    if (seconds < 5)   return 'ahora';
+    if (seconds < 60)  return Math.floor(seconds) + 's';
+    if (seconds < 3600) return Math.floor(seconds/60) + 'm ' + Math.floor(seconds%60) + 's';
+    return Math.floor(seconds/3600) + 'h';
+}
+
+function fmtLocal(isoStr) {
+    if (!isoStr) return '--';
+    try { return new Date(isoStr).toLocaleString('es-PE', { hour12: false }); }
+    catch (e) { return isoStr; }
+}
+
+// Reconstruye EXACTAMENTE lo que el ESP32 pinta en su LCD fisico.
+// Mantener sincronizado con lcdRenderLive() de sketch.ino (v2.1 edge-primary).
+function renderLcd(info) {
+    if (!info) return;
+    const online = info.online;
+    const e = info.edge || {};
+    const rf  = e.rf_signal, gb = e.gb_signal, mam = e.mamdani_signal;
+    const finalSig = online ? (rf || gb || mam) : 0;
+    const src = info.decision_src || 'edge_fail';
+
+    // Fila 1: lectura + indicador conexion. Formato exacto 20 chars
+    // del sketch: "MOI:55% T:25C H:60%*" (sin espacio antes del *)
+    const t = info.temp != null ? Math.round(info.temp) : '--';
+    const h = info.humidity != null ? Math.round(info.humidity) : '--';
+    const m = info.moi != null ? Math.round(info.moi) : '--';
+    const linkChar = online ? '*' : '.';
+    const row1 = `MOI:${pad(String(m),2)}% T:${pad(String(t),2)}C H:${pad(String(h),2)}%${linkChar}`;
+    document.getElementById('lcdRow0').textContent = row1;
+
+    // Fila 2: estado del rele
+    document.getElementById('lcdRow1').textContent = `RELE: ${finalSig ? 'ON ' : 'OFF'}`.padEnd(20, ' ').slice(0, 20);
+
+    // Fila 3: fuente de la decision. Igual que el sketch:
+    //   "SOURCE EDGE"   -- el edge AI (RF+GB+Mamdani) decidio localmente
+    //   "SOURCE CLOUD"  -- el edge fallo, se uso la opinion del backend
+    //   "SOURCE FALLO"  -- sin decision valida
+    let srcLabel;
+    if (src === 'edge')         srcLabel = 'SOURCE EDGE';
+    else if (src === 'cloud')   srcLabel = 'SOURCE CLOUD';
+    else                        srcLabel = 'SOURCE FALLO';
+    document.getElementById('lcdRow2').textContent = srcLabel.padEnd(20, ' ').slice(0, 20);
+
+    // Fila 4: votos
+    const votes = e.votes_yes != null ? e.votes_yes : '-';
+    document.getElementById('lcdRow3').textContent = `VOTOS ${votes}/3 regar`.padEnd(20, ' ').slice(0, 20);
+}
+
+function renderEdge() {
+    if (!edgeInfo || !edgeInfo.edge) {
+        ['voteRF','voteGB','voteMam'].forEach(id => document.getElementById(id).textContent = '-');
+        ['voteRFTile','voteGBTile','voteMamTile'].forEach(id => document.getElementById(id).className = 'vote-tile text-center vote-na');
+        document.getElementById('finalSignal').textContent = '--';
+        document.getElementById('finalConf').textContent = 'confianza --';
+        document.getElementById('finalBanner').className = 'final-banner';
+        document.getElementById('edgeSrcBadge').textContent = '--';
+        document.getElementById('edgeSrcBadge').className = 'badge bg-secondary';
+        return;
+    }
+    const e = edgeInfo.edge;
+    const src = edgeInfo.decision_src || 'edge';
+    const rf  = e.rf_signal, gb = e.gb_signal, mam = e.mamdani_signal;
+    const online = edgeInfo.online;
+
+    document.getElementById('voteRF').textContent  = rf === 1 ? 'REGAR' : 'NO';
+    document.getElementById('voteGB').textContent  = gb === 1 ? 'REGAR' : 'NO';
+    document.getElementById('voteMam').textContent = e.mamdani_score != null ? Math.round(e.mamdani_score) : '-';
+    document.getElementById('voteRFTile').className  = 'vote-tile text-center ' + (rf === 1 ? 'vote-on' : 'vote-off');
+    document.getElementById('voteGBTile').className  = 'vote-tile text-center ' + (gb === 1 ? 'vote-on' : 'vote-off');
+    document.getElementById('voteMamTile').className = 'vote-tile text-center ' + (mam === 1 ? 'vote-on' : 'vote-off');
+
+    const finalSig = online ? (rf || gb || mam) : 0;
+    const finalEl = document.getElementById('finalSignal');
+    const banner = document.getElementById('finalBanner');
+    finalEl.textContent = finalSig ? '💧 RELE ON' : '⭕ RELE OFF';
+    if (finalSig) {
+        finalEl.className = 'h2 mb-1 text-success';
+        banner.className = 'final-banner on';
+    } else {
+        finalEl.className = 'h2 mb-1 text-secondary';
+        banner.className = 'final-banner off';
+    }
+    document.getElementById('finalConf').textContent = 'edge AI local · <5 ms';
+
+    // Fuente de la decision:
+    //   'edge'      -- el edge AI decidio (caso normal per docs CRITICO 3)
+    //   'cloud'     -- edge fallo, opinion del backend
+    //   'edge_fail' -- sin decision valida
+    const srcBadge = document.getElementById('edgeSrcBadge');
+    if (src === 'edge') {
+        srcBadge.innerHTML = '<i class="bi bi-cpu-fill"></i> EDGE';
+        srcBadge.className = 'badge bg-success';
+    } else if (src === 'cloud') {
+        srcBadge.innerHTML = '<i class="bi bi-cloud-fill"></i> CLOUD';
+        srcBadge.className = 'badge bg-warning text-dark';
+    } else {
+        srcBadge.innerHTML = '<i class="bi bi-x-circle-fill"></i> FALLO';
+        srcBadge.className = 'badge bg-danger';
+    }
+
+    // Cloud opinion (informativa): muestra lo que el backend opina vs el edge
+    const co = edgeInfo.cloud_opinion;
+    const cloudBox = document.getElementById('cloudOpinionBox');
+    if (cloudBox && co && co.prediction_text) {
+        const sig = co.prediction;
+        const conf = co.confidence || 0;
+        const txt  = sig === 1 ? 'REGAR' : 'NO REGAR';
+        const cls  = sig === 1 ? 'text-warning' : 'text-muted';
+        cloudBox.innerHTML =
+            '<small class="text-muted"><i class="bi bi-cloud-fill"></i> Backend (informativo):</small> ' +
+            `<span class="${cls}"><strong>${txt}</strong></span> ` +
+            `<small class="text-muted">(${(conf*100).toFixed(0)}% conf)</small>`;
+    } else if (cloudBox) {
+        cloudBox.innerHTML = '<small class="text-muted">Backend no respondio aun</small>';
+    }
+}
+
+function renderConnection() {
+    if (!edgeInfo) return;
+    const age = edgeInfo.age_seconds;
+    const online = edgeInfo.online;
+    document.getElementById('heroNode').textContent = edgeInfo.node_id || '--';
+    document.getElementById('heroAge').textContent = fmtAge(age);
+    const dot = document.getElementById('heroDot');
+    const statusBadge = document.getElementById('connStatus');
+    if (online) {
+        dot.className = 'live-dot online';
+        statusBadge.innerHTML = '<i class="bi bi-circle-fill"></i> ONLINE';
+        statusBadge.className = 'badge bg-success';
+    } else {
+        dot.className = 'live-dot offline';
+        statusBadge.innerHTML = '<i class="bi bi-circle-fill"></i> OFFLINE';
+        statusBadge.className = 'badge bg-danger';
+    }
+}
+
+function renderLatest() {
+    if (!edgeInfo) return;
+    const t = edgeInfo.temp, h = edgeInfo.humidity, m = edgeInfo.moi;
+    if (t != null) document.getElementById('currentTemp').textContent = t.toFixed(1) + '°C';
+    if (h != null) document.getElementById('currentHum').textContent  = h.toFixed(1) + '%';
+    if (m != null) {
+        document.getElementById('currentMoi').textContent = m.toFixed(1);
+        document.getElementById('currentMoiCat').textContent =
+            m < 30 ? 'Seco' : m < 60 ? 'Intermedio' : m < 80 ? 'Óptimo' : 'Húmedo';
+    }
+    document.getElementById('currentTime').textContent = fmtLocal(edgeInfo.last_timestamp);
+
+    // Sensor pills del device view
+    document.getElementById('dhtVal').textContent = (t != null && h != null) ? `${t.toFixed(1)}°C ${h.toFixed(0)}%` : '--';
+    document.getElementById('potVal').textContent = m != null ? `MOI ${m.toFixed(0)}%` : '--';
+    if (edgeInfo.edge) {
+        const rf = edgeInfo.edge.rf_signal, gb = edgeInfo.edge.gb_signal, mam = edgeInfo.edge.mamdani_signal;
+        const finalSig = edgeInfo.online ? (rf || gb || mam) : 0;
+        if (finalSig !== lastRele) {
+            lastRele = finalSig;
+        }
+        const releDot = document.getElementById('dotRELAY');
+        const releVal = document.getElementById('releVal');
+        if (finalSig) {
+            releDot.className = 'dot on';
+            releVal.textContent = 'ON';
+            releVal.className = 'text-success';
+        } else {
+            releDot.className = 'dot';
+            releVal.textContent = 'OFF';
+            releVal.className = 'text-muted';
+        }
+        const buzz = document.getElementById('buzzVal');
+        if (finalSig && edgeInfo.edge.buzzed) {
+            buzz.textContent = 'bip!';
+            buzz.className = 'text-warning';
+        } else {
+            buzz.textContent = 'idle';
+            buzz.className = 'text-muted';
+        }
+    }
+}
+
+function renderAll() {
+    renderConnection();
+    renderLatest();
+    renderEdge();
+    renderLcd(edgeInfo);
+}
+
+async function pollEdge() {
+    try {
+        const r = await fetch('/api/edge-status', { headers: { 'bypass-tunnel-reminder': '1' } });
+        if (!r.ok) return;
+        edgeInfo = await r.json();
+        renderAll();
+    } catch (e) { /* ignore */ }
+}
+
+async function pollPredictions() {
+    try {
+        const r = await fetch('/api/last-prediction', { headers: { 'bypass-tunnel-reminder': '1' } });
+        if (!r.ok) return;
+        const p = await r.json();
+        if (p.timestamp && !predictions.find(x => x.timestamp === p.timestamp)) {
+            predictions.unshift(p);
+            predictions = predictions.slice(0, 10);
+            renderPredictions();
+        }
+    } catch (e) { /* ignore */ }
+}
+
+function renderPredictions() {
+    const counter = document.getElementById('predictionCounter');
+    counter.textContent = predictions.length + ' entrada' + (predictions.length !== 1 ? 's' : '');
+
+    if (predictions.length === 0) {
+        document.getElementById('noPredictions').style.display = 'block';
+        document.getElementById('predictionsContainer').style.display = 'none';
+        return;
+    }
+
+    document.getElementById('noPredictions').style.display = 'none';
+    document.getElementById('predictionsContainer').style.display = 'block';
+
+    let html = '';
+    predictions.forEach((p, index) => {
+        const isRegar = p.prediction === 'Requiere Riego';
+        const badgeClass = isRegar ? 'success' : 'danger';
+        const icon = isRegar ? 'droplet-fill' : 'x-circle-fill';
+        const isLatest = index === 0;
+        html += `
+            <div class="alert alert-${badgeClass} alert-dismissible fade show ${isLatest ? 'border border-3 border-dark' : ''} mb-2 py-2">
+                <div class="d-flex justify-content-between align-items-start">
+                    <div class="flex-grow-1">
+                        <i class="bi bi-${icon}"></i>
+                        <strong>${p.prediction}</strong> ${isLatest ? '<span class="badge bg-dark ms-2">NUEVA</span>' : ''}
+                        <span class="ms-2">Conf: ${(p.confidence*100).toFixed(1)}%</span>
+                        <br>
+                        <small>T: ${p.temperatura}°C · H: ${p.humedad}% · MOI: ${p.moi.toFixed(1)}</small>
+                        <br>
+                        <small class="text-muted"><i class="bi bi-clock"></i> ${p.timestamp}</small>
+                    </div>
+                </div>
+            </div>
+        `;
+    });
+
+    document.getElementById('predictionsContainer').innerHTML = html;
+}
+
+function onParamsChange() { /* placeholder - cambios se aplican al instante */ }
+
+pollEdge();
+pollPredictions();
+setInterval(pollEdge, 2000);
+setInterval(pollPredictions, 2000);
+</script>
+{% endblock %}

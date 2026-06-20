@@ -1,0 +1,21 @@
+# Wokwi Library List
+# See https://docs.wokwi.com/guides/libraries
+#
+# Detected from sketch.ino (#include lines):
+#   <WiFi.h>          -> ESP32 Arduino core (builtin, no install)
+#   <HTTPClient.h>    -> ESP32 Arduino core (builtin, no install)
+#   <ArduinoJson.h>   -> ArduinoJson  (installed via arduino-cli)
+#   <DHTesp.h>        -> DHT sensor library for ESPx  (installed via arduino-cli)
+#   <LiquidCrystal.h> -> LiquidCrystal (parallel HD44780)  (installed via arduino-cli)
+#
+# Notes:
+#  * The LCD part used in diagram.json is wokwi-lcd2004 (PARALLEL HD44780,
+#    6 wires: RS, E, D4..D7). It is driven with the standard LiquidCrystal
+#    library -- NOT LiquidCrystal_I2C.
+#  * The Wokwi VSCode extension will read this file and offer to install
+#    any missing libraries automatically.
+#  * The Wokwi Cloud (wokwi.com) will also use this list to resolve libs.
+
+DHT sensor library for ESPx
+ArduinoJson
+LiquidCrystal

@@ -1,0 +1,164 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link " Sistema de Riego" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e5]: 
+        - text: Sistema de Riego
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "Predicción Individual" [ref=e9] [cursor=pointer]:
+            - /url: /prediccion-individual
+        - listitem [ref=e10]:
+          - link "Predicción Masiva" [ref=e11] [cursor=pointer]:
+            - /url: /prediccion-masiva
+        - listitem [ref=e12]:
+          - link "Dashboard" [ref=e13] [cursor=pointer]:
+            - /url: /dashboard
+        - listitem [ref=e14]:
+          - link "Análisis en Vivo" [ref=e15] [cursor=pointer]:
+            - /url: /analisis-vivo
+  - main [ref=e16]:
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - heading " Análisis en Vivo" [level=2] [ref=e20]:
+            - generic [ref=e21]: 
+            - text: Análisis en Vivo
+          - text: Edge AI on-device · RF + GB + Mamdani · <5 ms
+        - generic [ref=e22]:
+          - generic [ref=e24]: node
+          - generic [ref=e25]: "--"
+          - generic [ref=e26]: ·
+          - generic [ref=e27]: última
+          - generic [ref=e28]: "--"
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - generic [ref=e31]:
+            - generic [ref=e32]:
+              - heading " Dispositivo (Wokwi sim.)" [level=5] [ref=e33]:
+                - generic [ref=e34]: 
+                - text: Dispositivo (Wokwi sim.)
+              - generic [ref=e35]:
+                - generic [ref=e36]: 
+                - text: "--"
+            - generic [ref=e38]:
+              - generic [ref=e39]:
+                - generic [ref=e49]: ESP32-WROOM-32
+                - generic [ref=e50]:
+                  - generic [ref=e51]: LCD 20x4 · HD44780
+                  - generic [ref=e52]:
+                    - generic [ref=e53]: MOI:--% T:--C H:--% .
+                    - generic [ref=e54]: "RELE: --"
+                    - generic [ref=e55]: DECISION --
+                    - generic [ref=e56]: VOTOS -/3 regar
+                - generic [ref=e57]: GPIO 16 17 18 19 21 22 · DHT22@4 · POT@34 · RELAY@26
+              - generic [ref=e58]:
+                - generic [ref=e59]:
+                  - generic [ref=e61]: 🌡 DHT22
+                  - generic [ref=e62]: "--"
+                - generic [ref=e63]:
+                  - generic [ref=e65]: 🎚 POT
+                  - generic [ref=e66]: "--"
+                - generic [ref=e67]:
+                  - generic [ref=e69]: 💧 RELE
+                  - generic [ref=e70]: "OFF"
+                - generic [ref=e71]:
+                  - generic [ref=e73]: 🔊 BUZZ
+                  - generic [ref=e74]: idle
+          - generic [ref=e75]:
+            - heading " Lectura Actual" [level=5] [ref=e77]:
+              - generic [ref=e78]: 
+              - text: Lectura Actual
+            - generic [ref=e79]:
+              - generic [ref=e80]:
+                - generic [ref=e81]:
+                  - text: Temperatura
+                  - heading "--" [level=2] [ref=e82]
+                  - text: °C
+                - generic [ref=e83]:
+                  - text: Humedad
+                  - heading "--" [level=2] [ref=e84]
+                  - text: "%"
+                - generic [ref=e85]:
+                  - text: MOI
+                  - heading "--" [level=2] [ref=e86]
+                  - text: "--"
+              - generic [ref=e87]: "--"
+          - generic [ref=e88]:
+            - generic [ref=e89]:
+              - heading " Edge AI · Desglose de Voto" [level=5] [ref=e90]:
+                - generic [ref=e91]: 
+                - text: Edge AI · Desglose de Voto
+              - generic [ref=e92]: "--"
+            - generic [ref=e93]:
+              - generic [ref=e94]:
+                - generic [ref=e96]:
+                  - text: Random Forest
+                  - generic [ref=e97]: "-"
+                  - text: voto
+                - generic [ref=e99]:
+                  - text: Gradient Boost
+                  - generic [ref=e100]: "-"
+                  - text: voto
+                - generic [ref=e102]:
+                  - text: Mamdani
+                  - generic [ref=e103]: "-"
+                  - text: score
+              - generic [ref=e104]:
+                - generic [ref=e105]: "--"
+                - text: confianza --
+        - generic [ref=e106]:
+          - generic [ref=e107]:
+            - generic [ref=e108]:
+              - heading " Parámetros" [level=5] [ref=e109]:
+                - generic [ref=e110]: 
+                - text: Parámetros
+              - generic [ref=e111]:
+                - generic [ref=e112]: 
+                - text: Activo
+            - generic [ref=e114]:
+              - generic [ref=e115]:
+                - generic [ref=e116]:
+                  - generic [ref=e117]: 
+                  - text: Cultivo
+                - combobox [ref=e118]:
+                  - option "Wheat" [selected]
+                  - option "Chilli"
+                  - option "Potato"
+                  - option "Carrot"
+                  - option "Tomato"
+              - generic [ref=e119]:
+                - generic [ref=e120]:
+                  - generic [ref=e121]: 
+                  - text: Suelo
+                - combobox [ref=e122]:
+                  - option "Black Soil" [selected]
+                  - option "Clay Soil"
+                  - option "Sandy Soil"
+                  - option "Red Soil"
+                  - option "Loam Soil"
+                  - option "Alluvial Soil"
+                  - option "Chalky Soil"
+              - generic [ref=e123]:
+                - generic [ref=e124]:
+                  - generic [ref=e125]: 
+                  - text: Etapa
+                - combobox [ref=e126]:
+                  - option "Germination"
+                  - option "Seedling Stage"
+                  - option "Vegetative"
+                  - option "Flowering" [selected]
+                  - option "Pollination"
+                  - option "Fruit Formation"
+                  - option "Maturation"
+                  - option "Harvest"
+          - generic [ref=e127]:
+            - generic [ref=e128]:
+              - heading " Historial Reciente" [level=5] [ref=e129]:
+                - generic [ref=e130]: 
+                - text: Historial Reciente
+              - generic [ref=e131]: 0 entradas
+            - generic [ref=e133]:
+              - generic [ref=e134]: 
+              - paragraph [ref=e135]: Esperando primera lectura del ESP32...

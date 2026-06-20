@@ -1,0 +1,125 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link " Sistema de Riego" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e5]: 
+        - text: Sistema de Riego
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "Predicción Individual" [ref=e9] [cursor=pointer]:
+            - /url: /prediccion-individual
+        - listitem [ref=e10]:
+          - link "Predicción Masiva" [ref=e11] [cursor=pointer]:
+            - /url: /prediccion-masiva
+        - listitem [ref=e12]:
+          - link "Dashboard" [ref=e13] [cursor=pointer]:
+            - /url: /dashboard
+        - listitem [ref=e14]:
+          - link "Análisis en Vivo" [ref=e15] [cursor=pointer]:
+            - /url: /analisis-vivo
+  - main [ref=e16]:
+    - generic [ref=e17]:
+      - heading " Análisis en Vivo" [level=2] [ref=e18]:
+        - generic [ref=e19]: 
+        - text: Análisis en Vivo
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - heading "Control de Monitoreo" [level=5] [ref=e24]
+            - generic [ref=e25]:
+              - paragraph [ref=e26]: Monitorea Firebase y predice automáticamente cuando se agregan nuevos valores.
+              - generic [ref=e27]:
+                - button " Iniciar Monitoreo" [ref=e28] [cursor=pointer]:
+                  - generic [ref=e29]: 
+                  - text: Iniciar Monitoreo
+                - button " Detener Monitoreo" [disabled]:
+                  - generic: 
+                  - text: Detener Monitoreo
+              - generic [ref=e31]:
+                - generic [ref=e32]: 
+                - text: Detenido
+          - generic [ref=e33]:
+            - heading "Datos Actuales Firebase" [level=5] [ref=e35]
+            - generic [ref=e36]:
+              - generic [ref=e37]:
+                - generic [ref=e38]: Temperatura
+                - heading "--°C" [level=3] [ref=e39]
+              - generic [ref=e40]:
+                - generic [ref=e41]: Humedad Ambiental
+                - heading "--%" [level=3] [ref=e42]
+              - generic [ref=e43]:
+                - generic [ref=e44]: MOI (Lógica Difusa)
+                - heading "--" [level=3] [ref=e45]
+                - text: "--"
+              - generic [ref=e46]:
+                - generic [ref=e47]: Última actualización
+                - paragraph [ref=e48]: "--"
+          - generic [ref=e49]:
+            - generic [ref=e50]:
+              - heading "Parámetros de Predicción" [level=5] [ref=e51]
+              - generic [ref=e52]:
+                - generic [ref=e53]: 
+                - text: Activo
+            - generic [ref=e54]:
+              - text: 
+              - generic [ref=e55]:
+                - generic [ref=e56]:
+                  - generic [ref=e57]:
+                    - generic [ref=e58]: 
+                    - text: Tipo de Cultivo
+                  - combobox [ref=e59]:
+                    - option "Wheat" [selected]
+                    - option "Chilli"
+                    - option "Potato"
+                    - option "Carrot"
+                    - option "Tomato"
+                - generic [ref=e60]:
+                  - generic [ref=e61]:
+                    - generic [ref=e62]: 
+                    - text: Tipo de Suelo
+                  - combobox [ref=e63]:
+                    - option "Black Soil" [selected]
+                    - option "Clay Soil"
+                    - option "Sandy Soil"
+                    - option "Red Soil"
+                    - option "Loam Soil"
+                    - option "Alluvial Soil"
+                    - option "Chalky Soil"
+                - generic [ref=e64]:
+                  - generic [ref=e65]:
+                    - generic [ref=e66]: 
+                    - text: Etapa de Desarrollo
+                  - combobox [ref=e67]:
+                    - option "Germination"
+                    - option "Seedling Stage"
+                    - option "Vegetative Growth"
+                    - option "Flowering" [selected]
+                    - option "Pollination"
+                    - option "Fruit Formation"
+                    - option "Maturation"
+                    - option "Harvest"
+                - generic [ref=e68]:
+                  - paragraph [ref=e69]:
+                    - generic [ref=e70]: 
+                    - text: "Configuración Actual:"
+                  - generic [ref=e71]:
+                    - generic [ref=e72]:
+                      - generic [ref=e73]: "Cultivo:"
+                      - generic [ref=e74]: Wheat
+                    - generic [ref=e75]:
+                      - generic [ref=e76]: "Suelo:"
+                      - generic [ref=e77]: Black Soil
+                    - generic [ref=e78]:
+                      - generic [ref=e79]: "Etapa:"
+                      - generic [ref=e80]: Flowering
+                - button " Aplicar Cambios" [disabled]:
+                  - generic: 
+                  - text: Aplicar Cambios
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - heading "Predicciones en Tiempo Real" [level=5] [ref=e84]
+            - generic [ref=e85]: 0 predicciones
+          - generic [ref=e87]:
+            - generic [ref=e88]: 
+            - paragraph [ref=e89]: Inicia el monitoreo para ver predicciones automáticas

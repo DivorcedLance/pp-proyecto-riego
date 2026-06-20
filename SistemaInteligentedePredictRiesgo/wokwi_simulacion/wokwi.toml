@@ -1,0 +1,16 @@
+[wokwi]
+version = 1
+# Apuntamos al binario pre-compilado por build.ps1 para que el simulador
+# cargue SIEMPRE nuestra ultima compilacion (no la que cachea arduino-cli).
+# Si prefieres que la extension compile on-the-fly, cambia a:
+#   firmware = "auto"
+firmware = "build/sketch.ino.elf"
+elf     = "build/sketch.ino.elf"
+
+[[networks]]
+type = "wifi"
+ssid = "Wokwi-GUEST"
+password = ""
+
+[runtime]
+ignore_modbus = true

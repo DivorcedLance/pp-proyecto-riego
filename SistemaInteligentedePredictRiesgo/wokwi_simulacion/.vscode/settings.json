@@ -1,0 +1,13 @@
+{
+  "wokwi.board": "board-esp32-devkit-c-v4",
+  "wokwi.fqbn": "esp32:esp32:esp32doit-devkit-v1",
+  "wokwi.autoReload": true,
+  "wokwi.cli": "arduino-cli",
+  "arduino.additionalUrls": [
+    "https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json"
+  ],
+  "files.associations": {
+    "wokwi.toml": "toml",
+    "diagram.json": "jsonc"
+  }
+}

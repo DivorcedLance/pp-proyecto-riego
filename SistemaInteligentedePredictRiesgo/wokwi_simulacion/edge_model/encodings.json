@@ -1,0 +1,100 @@
+{
+  "crop_classes": [
+    "Carrot",
+    "Chilli",
+    "Potato",
+    "Tomato",
+    "Wheat"
+  ],
+  "soil_classes": [
+    "Alluvial Soil",
+    "Black Soil",
+    "Chalky Soil",
+    "Clay Soil",
+    "Loam Soil",
+    "Red Soil",
+    "Sandy Soil"
+  ],
+  "seedling_classes": [
+    "Desarrollo_Vegetativo",
+    "Floracion",
+    "Fructificacion",
+    "Germinacion"
+  ],
+  "stage_map": {
+    "Germination": "Germinacion",
+    "Seedling Stage": "Germinacion",
+    "Vegetative Growth / Root or Tuber Development": "Desarrollo_Vegetativo",
+    "Flowering": "Floracion",
+    "Pollination": "Floracion",
+    "Fruit/Grain/Bulb Formation": "Fructificacion",
+    "Maturation": "Fructificacion",
+    "Harvest": "Fructificacion"
+  },
+  "kc_arandano": {
+    "Germinacion": 0.3,
+    "Desarrollo_Vegetativo": 0.7,
+    "Floracion": 1.05,
+    "Fructificacion": 0.9
+  },
+  "scaler_mean": [
+    2.4493972525932155,
+    3.62956733015606,
+    1.6840482197925428,
+    41.759087935706944,
+    28.31782076441454,
+    67.11036351742828,
+    0.4920308102046538,
+    0.5827853868586359,
+    1249.3495000467246,
+    895.9642089524343,
+    5046.845715353706,
+    2478.8051583964116,
+    23.194094009905616,
+    1.3309036538641248,
+    22.124170890570976,
+    0.010895605947618991
+  ],
+  "scaler_scale": [
+    1.4957763359662548,
+    1.9057702084819894,
+    1.131267061768523,
+    27.110583416339576,
+    9.698723426664307,
+    23.303322164711556,
+    0.3438516064067052,
+    0.5411851044778775,
+    1035.1204712261226,
+    571.1457443530436,
+    2823.782646546724,
+    2688.8783884416807,
+    19.851268924962145,
+    4.110283157970293,
+    24.704398170265087,
+    0.014075837913884833
+  ],
+  "feature_order": [
+    "crop_enc",
+    "soil_enc",
+    "seedling_enc",
+    "moi",
+    "temp",
+    "humidity",
+    "etc",
+    "temp_humidity_ratio",
+    "moi_temp_interaction",
+    "temp_sq",
+    "humidity_sq",
+    "moi_sq",
+    "moi_deficit",
+    "moi_exceso",
+    "moi_etc_interaction",
+    "etc_humidity_ratio"
+  ],
+  "gb_n_trees": 15,
+  "gb_learning_rate": 0.08,
+  "gb_init_score": 0.0,
+  "rf_n_trees": 5,
+  "rf_max_depth": 5,
+  "gb_max_depth": 3
+}
